@@ -11,6 +11,7 @@
 ---
 
 ## 🛠️ Tech Stack
+[![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)](#)
 **Languages:** C, C++, JavaScript  
 **Frontend:** HTML, CSS, Tailwind, React  
 **Tools:** Git, GitHub, VS Code  
