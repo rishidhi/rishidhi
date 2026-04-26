@@ -24,7 +24,7 @@
 
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=rishidhi&show_icons=true&theme=default)
+![Stats](https://github-readme-stats.vercel.app/api?username=rishidhi&show_icons=true&theme=black-ice)
 
 ---
 
