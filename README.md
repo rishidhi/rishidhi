@@ -1,4 +1,42 @@
-## Hi there 👋
+# Hi, I'm Rishidhi Shukla 👋
+
+🎓 BTech Student | 💻 Web Dev & DSA Enthusiast  
+---
+
+## 🚀 About Me
+- 🌱 Currently learning **React & Data Structures**
+- 💡 Interested in **problem solving and building real-world projects**
+- ⚡ Focused on **consistent growth and skill development**
+
+---
+
+## 🛠️ Tech Stack
+**Languages:** C, C++, JavaScript  
+**Frontend:** HTML, CSS, Tailwind, React  
+**Tools:** Git, GitHub, VS Code  
+
+---
+
+
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+
+---
+
+## 🔥 Contribution Streak
+![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME)
+
+---
+
+## 📫 Connect with Me
+- 💼 LinkedIn:https://www.linkedin.com/in/rishidhi-shukla-6491b5367/
+---
+
+## ✨ Beyond Code
+- 🚀 Exploring new technologies and ideas  
+- 🎯 Discipline, consistency, and growth mindset  
+
 
 <!--
 **rishidhi/rishidhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
