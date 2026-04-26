@@ -27,7 +27,7 @@
 
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=rishidhi&show_icons=true&theme=tokyonight)
 
 ---
 
@@ -37,7 +37,7 @@
 ---
 
 ## 🌐 Connect with Me
-[![LinkedIn](https://www.linkedin.com/in/rishidhi-shukla-6491b5367/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#)(https://www.linkedin.com/in/rishidhi-shukla-6491b5367/)
 ---
 
 ## ✨ Beyond Code
