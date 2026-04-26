@@ -37,7 +37,7 @@
 ---
 
 ## 🌐 Connect with Me
-[![LinkedIn](https://www.linkedin.com/in/rishidhi-shukla-6491b5367/)
+[![LinkedIn](https://www.linkedin.com/in/rishidhi-shukla-6491b5367/)]
 ---
 
 ## ✨ Beyond Code
