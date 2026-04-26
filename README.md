@@ -20,12 +20,12 @@
 
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default)
+![Stats](https://github-readme-stats.vercel.app/api?username=rishidhi&show_icons=true&theme=default)
 
 ---
 
 ## 🔥 Contribution Streak
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME)
+![Streak](https://streak-stats.demolab.com?user=rishidhi)
 
 ---
 
